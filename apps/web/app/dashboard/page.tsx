@@ -88,11 +88,10 @@ export default function DashboardPage() {
         </div>
 
         {/* Stats row */}
-        <div className="grid grid-cols-3 gap-px mb-14">
+        <div className="grid grid-cols-2 gap-px mb-14">
           {[
             { label: 'Countries Visited', value: profile?.countries_visited || 0, icon: Globe },
             { label: 'Trips Shared',      value: stories.length || profile?.trips_count || 0, icon: BookOpen },
-            { label: 'Pack Members',      value: '23K+',                           icon: MapPin },
           ].map(stat => (
             <div key={stat.label} className="p-6"
               style={{ background: 'rgba(255,255,255,0.03)', border: '1px solid rgba(255,255,255,0.06)' }}>

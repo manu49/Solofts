@@ -127,7 +127,7 @@ export default function HomePage() {
             </Link>
           ))}
         </div>
-        <Link href="/auth/login"
+        <Link href="/auth/signup"
           className="btn-clip px-6 py-2.5 text-xs tracking-widest uppercase font-medium transition-all hover:-translate-y-0.5"
           style={{ background: 'var(--coral)', color: 'white' }}>
           Join the Pack
@@ -157,7 +157,7 @@ export default function HomePage() {
           <div className="px-4 py-2.5 rounded-full text-xs tracking-wide backdrop-blur-sm border"
             style={{ background: 'rgba(255,255,255,0.06)', borderColor: 'rgba(255,255,255,0.12)' }}>
             <span className="inline-block w-2 h-2 rounded-full mr-2" style={{ background: 'var(--coral)' }} />
-            17.4K women traveling this month
+            Founding pack now forming
           </div>
         </div>
         <div className="hidden lg:block absolute bottom-1/3 right-14 animate-float"
@@ -201,23 +201,15 @@ export default function HomePage() {
             </Link>
           </div>
 
-          {/* Stats */}
-          <div className="flex gap-10 mt-14 pt-10 flex-wrap"
+          {/* Founding members */}
+          <div className="mt-14 pt-10"
             style={{ borderTop: '1px solid rgba(255,248,240,0.08)' }}>
-            {[
-              { n: '23K+', label: 'Women in the Pack' },
-              { n: '140+', label: 'Countries Covered' },
-              { n: '8.6K', label: 'Safety Reports' },
-            ].map(s => (
-              <div key={s.label}>
-                <div style={{ fontFamily: 'Bebas Neue, sans-serif', fontSize: 42, color: 'var(--gold)', lineHeight: 1 }}>
-                  {s.n}
-                </div>
-                <div className="text-xs tracking-widest uppercase mt-1" style={{ color: 'rgba(255,248,240,0.45)' }}>
-                  {s.label}
-                </div>
-              </div>
-            ))}
+            <div style={{ fontFamily: 'Bebas Neue, sans-serif', fontSize: 42, color: 'var(--gold)', lineHeight: 1 }}>
+              Be one of the first 100 women
+            </div>
+            <div className="text-xs tracking-widest uppercase mt-2" style={{ color: 'rgba(255,248,240,0.45)' }}>
+              Your stories shape what the pack becomes
+            </div>
           </div>
         </div>
       </section>
