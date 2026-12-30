@@ -14,7 +14,9 @@ export async function GET(request: Request) {
       return NextResponse.redirect(`${origin}${next}`)
     }
 
-    const message = encodeURIComponent('Your verification link is invalid or has expired. Please request a new sign-in link.')
+    // Email confirmation succeeds before this redirect, but the session can only
+    // be created in the browser that signed up (e.g. Instagram's in-app browser).
+    const message = encodeURIComponent('If you just confirmed your email, your account is ready. Sign in with your email and password. Otherwise the link may have expired, so request a new one.')
     return NextResponse.redirect(`${origin}/auth/error?message=${message}`)
   }
 
